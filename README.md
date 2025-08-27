@@ -1,0 +1,1 @@
+# vybor-mail-service
